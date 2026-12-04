@@ -2,22 +2,52 @@
   <div class="connect-inner" data-scroll-reveal-group>
     <div class="connect-copy-column">
       <h2 id="connect-title">Let's get in <span>touch.</span></h2>
-      <div
-        class="connect-hands"
+      <button
+        class="connect-stage"
+        type="button"
         data-connect-hands
-        role="button"
-        tabindex="0"
-        aria-label="Bring the hands together"
+        aria-label="Make the hands touch"
       >
         <img class="connect-hand connect-hand-left" src="/images/hands/left.png" alt="" />
         <img class="connect-hand connect-hand-right" src="/images/hands/right.png" alt="" />
+      </button>
+      <div class="connect-actions">
+        <a
+          class="connect-icon-button connect-email"
+          href="mailto:enkhamgalan.entwan@outlook.com"
+          aria-label="Email Entwan"
+          title="Email Entwan"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3.5 6.5h17v11h-17z" />
+            <path d="m4 7 8 6 8-6" />
+          </svg>
+        </a>
+        <a
+          class="connect-icon-button"
+          href="https://www.linkedin.com/in/entwan"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.5 8.5H3.5V20H6.5V8.5ZM5 3A1.75 1.75 0 1 0 5 6.5A1.75 1.75 0 0 0 5 3ZM20.5 13.4C20.5 9.9 18.6 8.2 16.1 8.2C14.1 8.2 13.2 9.3 12.7 10.1V8.5H9.7V20H12.7V13.6C12.7 11.9 13 10.3 15.1 10.3C17.1 10.3 17.2 12.2 17.2 13.7V20H20.2L20.5 13.4Z" />
+          </svg>
+        </a>
+        <a
+          class="connect-icon-button"
+          href="https://github.com/Enkhamgalan1230"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.5 2 2 6.6 2 12.2C2 16.7 4.9 20.5 8.8 21.8C9.3 21.9 9.5 21.6 9.5 21.3V19.4C6.7 20 6.1 18.2 6.1 18.2C5.6 17 5 16.7 5 16.7C4.1 16.1 5.1 16.1 5.1 16.1C6.1 16.2 6.6 17.2 6.6 17.2C7.5 18.8 8.9 18.3 9.5 18C9.6 17.3 9.9 16.8 10.2 16.5C8 16.2 5.7 15.3 5.7 11.5C5.7 10.4 6.1 9.5 6.7 8.8C6.6 8.5 6.3 7.5 6.8 6.1C6.8 6.1 7.6 5.8 9.5 7.1C10.3 6.9 11.1 6.8 12 6.8C12.9 6.8 13.7 6.9 14.5 7.1C16.4 5.8 17.2 6.1 17.2 6.1C17.7 7.5 17.4 8.5 17.3 8.8C17.9 9.5 18.3 10.4 18.3 11.5C18.3 15.3 16 16.2 13.8 16.5C14.2 16.8 14.5 17.5 14.5 18.5V21.3C14.5 21.6 14.7 21.9 15.2 21.8C19.1 20.5 22 16.7 22 12.2C22 6.6 17.5 2 12 2Z" />
+          </svg>
+        </a>
       </div>
-      <p class="connect-copy">
-        <a class="connect-email" href="mailto:enkhamgalan.entwan@outlook.com">enkhamgalan.entwan@outlook.com</a>
-        <button class="connect-copy-button" type="button" data-copy-email aria-label="Copy email address">
-          <span class="connect-copy-status" data-copy-status aria-live="polite">Copy</span>
-        </button>
-      </p>
     </div>
 
   </div>
@@ -76,92 +106,115 @@
     margin: 0 auto;
   }
 
-  .connect-copy-column { text-align: left; }
-
-  .connect-label {
-    margin: 0 0 14px;
-    color: #777;
-    font: 0.68rem var(--font-reading);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
+  .connect-copy-column { width: min(940px, 100%); margin: 0 auto; text-align: center; }
 
   .connect-section h2 {
-    max-width: 22ch;
-    margin-right: 0;
-    margin-left: 0;
-    font: 400 clamp(2.7rem, 4.2vw, 4.8rem)/0.9 "Instrument Serif", serif;
+    max-width: none;
+    margin: 0 0 clamp(20px, 3vh, 32px);
+    font: 400 clamp(3.2rem, 6vw, 6.2rem)/0.92 "Instrument Serif", serif;
     letter-spacing: -0.05em;
   }
 
   .connect-section h2 span { color: #4d7657; }
 
-  .connect-hands {
+  .connect-stage {
     position: relative;
-    width: min(760px, 100%);
-    height: 112px;
-    margin: -14px auto 0;
+    display: block;
+    width: min(940px, 100%);
+    height: 250px;
+    margin: 0 auto;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: transparent;
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
   }
+
+  .connect-stage:focus-visible { outline: 2px solid #4d7657; outline-offset: 6px; border-radius: 12px; }
 
   .connect-hand {
     position: absolute;
-    top: -2px;
+    top: 0;
     width: auto;
-    height: 140px;
+    height: clamp(130px, 18vw, 180px);
     user-select: none;
-    transition: transform 2.4s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
   }
 
   .connect-hand-left {
-    left: calc(50% - 450px);
+    left: 0;
     transform: translateX(0);
   }
 
   .connect-hand-right {
-    top: 10px;
-    height:150px;
-    right: calc(50% - 450px);
+    top: 18px;
+    height: clamp(138px, 19vw, 190px);
+    right: 0;
     transform: translateX(0);
   }
 
-  .connect-hands.is-touch .connect-hand-left { transform: translateX(var(--touch-distance, 0px)); }
-  .connect-hands.is-touch .connect-hand-right { transform: translateX(calc(var(--touch-distance, 0px) * -1)); }
+  .connect-stage.is-touch .connect-hand-left { transform: translateX(var(--touch-distance, 0px)); }
+  .connect-stage.is-touch .connect-hand-right { transform: translateX(calc(var(--touch-distance, 0px) * -1)); }
 
-  .connect-copy { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 58px auto 0; color: #4d7657; font: 0.9rem var(--font-reading); }
-  .connect-email { color: #111; text-decoration: none; border-bottom: 1px solid #4d7657; padding-bottom: 4px; }
-  .connect-email:hover, .connect-email:focus-visible { color: #4d7657; }
-  .connect-copy-button { border: 0; padding: 0; color: #4d7657; background: transparent; cursor: pointer; font: inherit; animation: copy-attention 3.6s infinite; }
-  .connect-copy-button.is-copied { animation: none; }
-  .connect-copy-button:hover, .connect-copy-button:focus-visible { color: #111; }
-  .connect-copy-status { letter-spacing: 0.08em; }
-
-  @keyframes copy-attention {
-    0%, 62%, 100% { transform: translateX(0) rotate(0); }
-    64% { transform: translateX(-5px) rotate(-8deg); }
-    66% { transform: translateX(5px) rotate(8deg); }
-    68% { transform: translateX(-7px) rotate(-10deg); }
-    70% { transform: translateX(7px) rotate(10deg); }
-    72% { transform: translateX(-5px) rotate(-7deg); }
-    74% { transform: translateX(5px) rotate(7deg); }
-    76% { transform: translateX(0) rotate(0); }
+  .connect-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: -18px;
+    transform: translateY(8px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 350ms ease, transform 350ms ease, visibility 0s linear 350ms;
   }
+
+  .connect-copy-column.is-revealed .connect-actions {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition-delay: 0s;
+  }
+
+  .connect-icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid rgba(77, 118, 87, 0.48);
+    border-radius: 999px;
+    color: #284c30;
+    background: rgba(246, 248, 243, 0.96);
+    text-decoration: none;
+    transition: border-color 180ms ease, color 180ms ease, background 180ms ease, transform 180ms ease;
+  }
+
+  .connect-icon-button svg { width: 19px; height: 19px; }
+  .connect-email svg { stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; }
+  .connect-icon-button:not(.connect-email) svg { fill: currentColor; }
+  .connect-icon-button:hover { transform: translateY(-2px); border-color: #4d7657; color: #17241a; background: #fff; }
+  .connect-icon-button:focus-visible { outline: 2px solid #4d7657; outline-offset: 4px; }
 
   @media (max-width: 700px) {
     .connect-section { min-height: 100svh; padding: 88px 20px; }
     .connect-inner { grid-template-columns: 1fr; gap: 42px; }
-    .connect-copy-column { transform: translateY(24px); }
-    .connect-section h2 { max-width: 15ch; font-size: clamp(3rem, 12vw, 4.5rem); }
-    .connect-hands { height: 92px; margin-top: -8px; }
-    .connect-hand { top: 8px; height: 76px; }
-    .connect-hand-left { left: calc(50% - 220px); }
-    .connect-hand-right { top: 14px; height: 84px; right: calc(50% - 220px); }
-    .connect-copy { margin-top: 46px; font-size: 0.9rem; }
+    .connect-copy-column { transform: none; }
+    .connect-section h2 { font-size: clamp(3rem, 12vw, 4.5rem); }
+    .connect-stage { width: calc(100% + 40px); height: 190px; margin-left: -20px; }
+    .connect-hand { height: min(90px, 26vw); }
+    .connect-hand-left { left: clamp(-145px, -30vw, -100px); }
+    .connect-hand-right { top: 10px; height: min(96px, 27vw); right: clamp(-145px, -30vw, -100px); }
+    .connect-actions { gap: 8px; margin-top: -56px; }
+    .connect-icon-button { width: 44px; height: 44px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
     .connect-section { transition: none; }
-    .connect-copy-button { animation: none; }
+    .connect-hand, .connect-actions, .connect-icon-button { transition: none; }
   }
 </style>
 
@@ -171,9 +224,50 @@
   );
 
   if (connectSection) {
+    const hands = connectSection.querySelector<HTMLElement>("[data-connect-hands]");
+    const connectCopyColumn = connectSection.querySelector<HTMLElement>(".connect-copy-column");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const touchDuration = reduceMotion ? 0 : 700;
+    let returnTimer = 0;
+    let hasPlayed = false;
+
+    const animateHands = () => {
+      if (!hands) return;
+      window.clearTimeout(returnTimer);
+      hands.classList.remove("is-touch");
+      connectCopyColumn?.classList.remove("is-revealed");
+
+      const leftHand = hands.querySelector<HTMLElement>(".connect-hand-left");
+      const rightHand = hands.querySelector<HTMLElement>(".connect-hand-right");
+
+      if (leftHand && rightHand) {
+        const baseGap =
+          rightHand.offsetLeft -
+          leftHand.offsetLeft -
+          leftHand.offsetWidth;
+        const touchDistance = Math.max(0, baseGap / 2);
+        hands.style.setProperty("--touch-distance", `${touchDistance}px`);
+      }
+
+      requestAnimationFrame(() => {
+        hands.classList.add("is-touch");
+        returnTimer = window.setTimeout(() => {
+          hands.classList.remove("is-touch");
+          connectCopyColumn?.classList.add("is-revealed");
+        }, touchDuration + 500);
+      });
+    };
+
+    hands?.addEventListener("click", animateHands);
+
     const connectObserver = new IntersectionObserver(
       ([entry]) => {
         connectSection.classList.toggle("is-visible", entry.isIntersecting);
+
+        if (entry.isIntersecting && !hasPlayed) {
+          hasPlayed = true;
+          animateHands();
+        }
       },
       {
         threshold: 0.18,
@@ -182,54 +276,5 @@
     );
 
     connectObserver.observe(connectSection);
-
-    const copyButton = connectSection.querySelector<HTMLButtonElement>("[data-copy-email]");
-    const copyStatus = connectSection.querySelector<HTMLElement>("[data-copy-status]");
-    const hands = connectSection.querySelector<HTMLElement>("[data-connect-hands]");
-    const email = "enkhamgalan.entwan@outlook.com";
-
-    const animateHands = () => {
-      copyButton?.classList.add("is-copied");
-      hands?.classList.remove("is-touch");
-      requestAnimationFrame(() => {
-        if (hands) {
-          const leftHand = hands.querySelector<HTMLElement>(".connect-hand-left");
-          const rightHand = hands.querySelector<HTMLElement>(".connect-hand-right");
-
-          if (leftHand && rightHand) {
-            const leftEdge = leftHand.getBoundingClientRect().right;
-            const rightEdge = rightHand.getBoundingClientRect().left;
-            const touchDistance = (rightEdge - leftEdge) / 2;
-            hands.style.setProperty("--touch-distance", `${touchDistance}px`);
-          }
-
-          hands.classList.add("is-touch");
-        }
-      });
-      window.setTimeout(() => hands?.classList.remove("is-touch"), 5200);
-    };
-
-    hands?.addEventListener("click", animateHands);
-    hands?.addEventListener("keydown", (event) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        animateHands();
-      }
-    });
-
-    copyButton?.addEventListener("click", async () => {
-      copyButton.classList.add("is-copied");
-      animateHands();
-
-      try {
-        await navigator.clipboard.writeText(email);
-        if (copyStatus) copyStatus.textContent = "Copied ✓";
-        window.setTimeout(() => {
-          if (copyStatus) copyStatus.textContent = "Copy";
-        }, 1800);
-      } catch {
-        window.location.href = `mailto:${email}`;
-      }
-    });
   }
 </script>
